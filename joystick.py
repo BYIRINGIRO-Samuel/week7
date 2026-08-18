@@ -1,7 +1,9 @@
+import utils.session
 import serial
 import time
 from vpython import sphere, vector, color, rate
 
+import utils.transport
 port = 'COM5'
 baud_rate = 9600
 
